@@ -1,0 +1,15 @@
+{
+    "name": "alanparra/asturiano-ocr-by-nuts",
+    "autoload": {
+        "psr-4": {
+          "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Alan250812GPR",
+            "email": "alan.2500gpr@gmail.com"
+        }
+    ],
+    "require": {}
+}
